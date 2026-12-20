@@ -32,7 +32,7 @@ android {
 }
 
 dependencies {
-    testImplementation(kotlin("test"))
+    testImplementation("org.jetbrains.kotlin:kotlin-test-junit:2.4.10")
 }
 
 licensee {

@@ -1,6 +1,6 @@
 module github.com/gih10012/wechatcopilot
 
-go 1.26.6
+go 1.26.12
 
 require (
 	github.com/modelcontextprotocol/go-sdk v1.7.0
